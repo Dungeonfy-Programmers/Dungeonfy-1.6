@@ -1,0 +1,65 @@
+#egg stuff
+on death:
+    victim is chicken:
+        drop egg at event-location
+		
+on right click:
+    if name of player's held item contains "&6Golden Egg":
+        cancel event
+		
+on right click:
+    if player's held item is egg:
+        cancel event
+		
+#unicorn		
+on death:
+    if name of attacker's off hand item is "&dUnicorn":
+        chance of 20%:
+            drop diamond at event-location
+            send message "&a&lLUCKY! &r&fYour &dUnicorn &fjust dropped a &bDiamond&f! &7(20%%)" to attacker
+            play sound "	entity.horse.ambient" with volume 1 and pitch 1 at attacker
+
+#mole
+every 1 seconds:
+    loop all players:
+        if name of loop-player's off hand item contains "&6Mole":
+            apply haste 5 to loop-player for 1 second
+
+#warden
+every 1 seconds:
+    loop all players:
+        if name of loop-player's off hand item contains "&dWarden":
+            apply strength 7 to loop-player for 1 second
+
+on damage:
+    if name of attacker's off hand item contains "&dWarden":
+        chance of 12.5%:
+            cancel event
+            damage victim by damage * 3
+            send title " " with subtitle "&1[⚔️] x3" to attacker for 1 second
+
+
+#dino whale
+on death:
+    if name of attacker's off hand item is "&dDino Whale":
+        add 4 to health of attacker
+		
+#parrot	
+on death:
+    if name of attacker's off hand item is "&eParrot":
+        chance of 4%:
+            drop diamond at event-location
+            send message "&a&lLUCKY! &r&fYour &eParrot &fjust dropped a &bDiamond&f! &7(4%%)" to attacker
+            play sound "	entity.parrot.ambient" with volume 1 and pitch 1 at attacker
+			
+#mlg rabbit
+every 1 seconds:
+    loop all players:
+        if name of loop-player's off hand item contains "&eMLG Rabbit":
+            apply jump boost 8 to loop-player for 1 second
+			
+#zombie
+every 1 seconds:
+    loop all players:
+        if name of loop-player's off hand item contains "&eZombie":
+            apply strength 3 to loop-player for 1 second

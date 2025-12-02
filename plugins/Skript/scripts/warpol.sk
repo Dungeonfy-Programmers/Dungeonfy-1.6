@@ -1,0 +1,38 @@
+#warpol 1 star	
+on left click:
+  player is holding a arrow in off hand
+  if name of player's tool contains "&5Warpol" or "&dWarpol":
+    remove 1 arrow from player
+    shoot arrow from player at speed 2
+    wait 1 seconds
+    remove 1 arrow from player
+    shoot arrow from player at speed 2
+
+on damage:
+  if name of attacker's tool contains "&5Warpol" or "&dWarpol":
+    damage victim by 20 hearts
+    play sound "entity.arrow.hit_player" with volume 1 and pitch 1 at attacker
+	
+on damage:
+  if name of attacker's tool contains "&5Warpol" or "&dWarpol":
+    summon a evoker fangs at event-location
+
+#warpol 2 star
+on death:
+  if name of attacker's tool contains "&5Warpol ✪✪" or "&dWarpol✪✪✪✪":
+    apply absorption 4 to the attacker for 90 seconds
+	
+#warpol 3 star		
+on damage:
+  if name of attacker's tool contains "&5Warpol ✪✪✪":
+    damage victim by 10 hearts
+
+#warpol 4 star
+on death:
+  if name of attacker's tool contains "&dWarpol ✪✪✪✪":
+    apply strength 2 to the attacker for 90 seconds
+	
+#warpol 5 star
+on damage:
+  if name of attacker's tool contains "&dWarpol ✪✪✪✪✪":
+    damage victim by damage * 10

@@ -1,0 +1,177 @@
+on damage:
+    name of attacker's tool is "&bFrozen Wand"
+    if victim is a monster:
+        apply slowness 5 to the victim for 10 seconds
+        apply glowing 5 to the victim for 10 seconds
+        play sound "block.glass.break" with volume 1 and pitch 1 at attacker
+
+#butchersaxe
+on death:
+     name of attacker's tool is "&bButcher's Axe"
+     chance of 25%:
+          drop 1 emerald at event-location
+
+on damage:
+    name of attacker's tool is "&dAspect of the Mountain":
+        apply slowness 2 to the victim for 10 seconds
+        apply glowing 5 to the victim for 10 seconds
+        play sound "block.glass.break" with volume 1 and pitch 1 at attacker
+
+on damage:
+    name of attacker's tool is "&dFrozen Staff":
+        apply slowness 4 to the victim for 10 seconds
+        apply glowing 5 to the victim for 10 seconds
+        play sound "block.glass.break" with volume 1 and pitch 1 at attacker
+
+
+on damage:
+    name of attacker's tool is "&8Decayed Axe":
+        apply wither 2 to the victim for 10 seconds
+        play sound "block.soulsand.break" with volume 1 and pitch 1 at attacker
+
+on damage:
+    victim is enderman
+    name of attacker's tool is "&5Voidcast Dagger ✦":
+        damage victim by damage * 1
+
+
+on damage:
+    name of attacker's tool is "&dDagger of the Sun":
+        apply regeneration 3 to all players in radius 10 of the attacker for 2 seconds
+		
+on left click:
+  player is holding a arrow in off hand
+  if name of player's tool contains "&5Ender Shortbow":
+    remove 1 arrow from player
+    shoot arrow from player at speed 2
+	
+on left click:
+  player is holding a arrow in off hand
+  if name of player's tool contains "&dWooden Shortbow":
+    remove 1 arrow from player
+    shoot arrow from player at speed 2
+	
+on damage:
+  if name of attacker's tool contains "&dWooden Shortbow":
+    damage victim by damage * 4 
+
+
+on damage:
+  if name of attacker's tool contains "&5Ender Shortbow":
+    damage victim by damage * 5 
+
+on damage:
+  name of attacker's tool contains "&4Suspicious Dagger"
+  chance of 25%:
+    cancel event
+    damage victim by damage * 2
+    send title " " with subtitle "&4Double Damage &7(25%%)" to attacker
+
+	
+on damage:
+  if name of attacker's held item is "&5Soul Gauntlet ✦":
+    apply slowness 10 to victim for 5 seconds
+    apply glowing 1 to victim for 5 seconds
+    apply wither 3 to victim for 5 seconds
+	
+
+on damage:
+    attacker is player
+    if victim is a guardian:
+        if name of attacker's tool is "&3Prismarine Blade" or "&3Sharper Prismarine Blade":
+            cancel event
+            damage victim by damage * 1
+        else:
+            cancel event
+            send message "&cA &3Prismarine Blade &cis required to damage this mob" to attacker
+			
+command /bonee:
+    permission: op
+    trigger:
+        teleport player to location(12.5, 12, 77.5, world)
+        
+#26.5, 47, 38.5
+
+on death:
+    name of attacker's tool is "&dExecutioner's Axe"
+    chance of 50%:
+        drop emerald at event-location
+	
+on death:
+     name of attacker's tool is "&6Enchant Blade"
+     chance of 50%:
+          drop 1 lapis lazuli at event-location
+	
+on left click:
+  if name of player's tool contains "&dDino Bow":
+    shoot arrow from player at speed 2
+	
+on damage:
+  if name of attacker's tool contains "&dDino Bow":
+    damage victim by 115 hearts
+
+#spider armor ___________________
+#helm
+on damage:
+    name of attacker's helmet contains "&dAustralian Spider Helmet"
+    chance of 20%:
+        cancel event
+        damage victim by damage * 2
+        send title " " with subtitle "&e[⚔️] x2" to attacker
+        send message "&fYour &dAustralian Spider Helmet &fjust doubled your damage!" to attacker
+
+#chestplate
+every 2 ticks:
+    loop all players:
+        if name of loop-player's chestplate contains "&dAustralian Spider Chestplate":
+            apply strength 5 to loop-player for 2 ticks
+			
+#leggings
+on damage:
+    name of victim's leggings contains "&dAustralian Spider Leggings"
+    chance of 10%:
+        cancel event
+        send message "&fYour &dAustralian Spider Leggings &fjust negated damage!" to victim
+
+#boots
+every 2 ticks:
+    loop all players:
+        if name of loop-player's boots contains "&dAustralian Spider Boots":
+            apply speed 5 to loop-player for 2 ticks
+            apply jump boost 5 to loop-player for 2 ticks
+			
+#axe of the nether and underworld
+on death:
+    name of attacker's held item contains "&dAxe of the Nether"
+    chance of 25%:
+        drop diamond at event-location
+		
+on death:
+    name of attacker's held item contains "&dAxe of the Underworld"
+    chance of 30%:
+        drop diamond at event-location
+		
+#blaze druid
+on death:
+    if name of victim contains "&c&lBlaze Druid":
+        drop 16 blaze rods at event-location
+		
+#silken blade
+on damage:
+    if name of attacker's held item contains "&dSilken":
+        cancel event
+        damage victim by damage * 2
+		
+#flame coat
+every 5 seconds:
+    loop all players:
+        if name of loop-player's chestplate contains "&dFlame Coat":
+            apply fire resistance 1 to loop-player for 5 seconds
+            apply strength 5 to loop-player for 5 seconds
+			
+#blood blade thing
+on death:
+    name of attacker's held item contains "&cBlood Moon"
+    chance of 10%:
+        add victim's max health * 0.5 to attacker's health
+        send message "&cYou just stole &4%victim%'s &clife!" to attacker

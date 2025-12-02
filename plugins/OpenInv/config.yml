@@ -1,0 +1,9 @@
+config-version: 4
+settings:
+  disable-saving: false
+  locale: en_us
+toggles:
+  silent-chest:
+    06bb65af-4af2-4ae3-83f1-8138b7d7a93e: true
+  any-chest:
+    0fd25756-9618-4fcb-b81d-97f2b7ec58a5: false

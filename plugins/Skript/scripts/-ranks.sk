@@ -1,0 +1,110 @@
+#admin ranks
+on chat:
+    name of player is "En0ok":
+        cancel event
+        broadcast "&6[BEAR] %player%: &f%Message%"
+		
+on chat:
+    name of player is "pooh_bear":
+        cancel event
+        broadcast "&6[BEAR] %player%: &f%Message%"
+		
+on chat:
+    name of player is "PollyPeppers":
+        cancel event
+        broadcast "&c[ADMIN] &f%player%: &f%Message%"
+
+on chat:
+    name of player is "Cosmoz_":
+        cancel event
+        broadcast "&4[DEV] &f%player%: &f%Message%"
+		
+on chat:
+    name of player is "Dr_b0nE":
+        cancel event
+        broadcast "&9[BONE] &f%player%: &f%Message%"
+		
+		
+on chat:
+    name of player is "ScootDaddy":
+        cancel event
+        broadcast "&9[BUILDER] &f%player%: &f%Message%"
+
+on chat:
+    name of player is "theaco1":
+        cancel event
+        broadcast "&3[ALT] %player%: &f%Message%"
+		
+on chat:
+    name of player is "Sjoerdcraft8":
+        cancel event
+        broadcast "&4[DEV] &f%player%: &f%Message%"
+		
+		
+on chat:
+    name of player is "Xceislor":
+        cancel event
+        broadcast "&2[MOD&0++&2] %player%: &f%Message%"
+
+on chat:
+    name of player is "d8ew":
+        cancel event
+        broadcast "&2[MOD&0&2] %player%: &f%Message%"
+
+
+#active players	
+on chat:
+    name of player is "DragonMasterMC25":
+        cancel event
+        broadcast "&a[ACTIVE] &f%player%: &f%Message%"
+			
+on chat:
+    name of player is "BowBear10":
+        cancel event
+        broadcast "&a[ACTIVE] &f%player%: &f%Message%"
+		
+on chat:
+    name of player is "d8ew":
+        cancel event
+        broadcast "&a[ACTIVE] %player%: &f%Message%"
+		
+on chat:
+    name of player is "scaryface":
+        cancel event
+        broadcast "&a[ACTIVE] %player%: &f%Message%"
+		
+#og accountes
+on chat:
+    name of player is "Cintar":
+        cancel event
+        broadcast "&6[OG] &f%player%: &f%Message%"
+		
+on chat:
+    name of player is "TinglyDesert888":
+        cancel event
+        broadcast "&6[OG] &f%player%: &f%Message%"
+
+on chat:
+    name of player is "VertexEZ":
+        cancel event
+        broadcast "&6[OG] &f%player%: &f%Message%"
+
+
+
+#yt and twitch ranks
+on chat:
+    name of player is "SevenBicycle718":
+        cancel event
+        broadcast "&c[&fYOUTUBE&c] %player%: &f%Message%"
+		
+on chat:
+    name of player is "taylah_g":
+        cancel event
+        broadcast "&5[&fTWITCH&5] %player%: &f%Message%"
+		
+#login
+on first login:
+    broadcast "&bWelcome to the server, %player% :D glad to see you here"
+	
+on login:
+    send message "&2welcome back :D" to player

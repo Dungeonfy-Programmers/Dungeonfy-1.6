@@ -1,0 +1,49 @@
+variables:
+	{frame} = gray stained glass pane
+
+command /warp:
+	permission message: "&4Access denied."
+	trigger:
+		open virtual chest inventory with size 6 named "&4Warp Menu" to player
+		format gui slot 0 and 1 and 2 and 3 and 4 and 5 and 6 and 7 and 8 and 9 and 10 and 11 and 13 and 14 and 15 and 16 and 17 and 18 and 19 and 20 and 21 and 22 and 23 and 24 and 25 and 26 and 27 and 28 and 29 and 30 and 31 and 32 and 33 and 34 and 35 and 36 and 37 and 38 and 39 and 40  and 41 and 42 and 43 and 44 and 45 and 46 and 47 and 48 and 50 and 51 and 52 and 53 of player with {frame} named " "
+		format gui slot 49 of player with barrier named "&4Close" to run:
+			close player's inventory
+
+
+		format gui slot 10 of player with grass block named "&fWarp to &6Spawn" with lore "&8Click to teleport" to run:
+			make player execute command "/execute at @p run tp @p 8.44 24.00 8.47 90 ~"
+			teleport player to location(8.5, 24, 8.5, world)
+			close player's inventory
+
+
+		format gui slot 12 of player with oak stair named "&7Warp to &6Village" with lore "&8Click to teleport" to run:
+			teleport player to location(-34, 30, -4, world)
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+
+		format gui slot 14 of player with iron ore named "&7Warp to &fThe Mines" with lore "&8Click to teleport" to run:
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+			teleport player to location(-117.5, 33, -1.5, world)
+
+		format gui slot 16 of player with nether bricks named "&7Warp to &cNether Fortress" with lore "&8Click to teleport" to run:
+			teleport player to location(14.5, 31, 340, world)
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+
+		format gui slot 28 of player with diamond ore named "&cForgotten Caverns" with lore "&8Click to teleport" to run:
+			make console execute command "/tp %player% 112.5 87 -297.5"
+			close player's inventory
+		
+		format gui slot 30 of player with cactus named "&7Warp to &6Desert Village" with lore "&8Click to teleport" to run:
+			teleport player to location(98.5, 24, 205, world)
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+			
+		format gui slot 32 of player with end stone named "&l&5The End" with lore "&8Click to teleport" to run:
+			teleport player to location(-100.5, 43, 128, world)
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+			
+		format gui slot 34 of player with oak sapling named "&bEnchanted Forest" with lore "&cComing out soon!"
+
+
+
+
+
+

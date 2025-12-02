@@ -1,0 +1,7 @@
+on chat:
+	if message is "fuck", "cock", "shit", "pussy", "nigger", "penis", "ass" or "dick":
+		cancel event
+		message "&6-----------------------------------------"
+		message "&c&lSwearing and attempting to circumvent the filter"
+		message "&c&lare against the rules."
+		message "&6-----------------------------------------"				

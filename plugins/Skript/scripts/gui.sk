@@ -1,0 +1,48 @@
+on rightclick on entity:
+	entity is a player:
+		open virtual chest inventory with size 6 named "&6%entity%" to player
+		format gui slot 0 and 1 and 2 and 3 and 4 and 5 and 6 and 7 and 8 and 9 and 10 and 11 and 12 and 13 and 14 and 15 and 16 and 17 and 18 and 19 and 20 and 21 and 22 and 23 and 24 and 25 and 26 and 27 and 28 and 29 and 30 and 31 and 32 and 33 and 34 and 35 and 36 and 37 and 38 and 39 and 40  and 41 and 42 and 43 and 44 and 45 and 46 and 47 and 48 and 50 and 51 and 52 and 53 of player with {frame} named " "
+		format gui slot 49 of player with barrier named "&4Close" to run:
+			close player's inventory
+
+#mainhand
+		if held item of entity is air:
+			format gui slot 1 of player with white stained glass pane named "&eMainhand Empty Slot!"
+		else:
+			format gui slot 1 of player with held item of entity
+
+#off hand
+		if off hand item of entity is air:
+			format gui slot 46 of player with white stained glass pane named "&eOffhand Empty Slot!"
+		else:
+			format gui slot 46 of player with off hand item of entity
+
+#chestplate
+		if chestplate of entity is air:
+			format gui slot 19 of player with white stained glass pane named "&eChestplate Empty Slot!"
+		else:
+			format gui slot 19 of player with chestplate of entity 
+#helmet
+		if helmet of entity is air:
+			format gui slot 10 of player with white stained glass pane named "&eHelmet Empty Slot!"
+		else:
+			format gui slot 10 of player with helmet of entity 
+		if leggings of entity is air:
+			format gui slot 28 of player with white stained glass pane named "&eLegging Empty Slot!"
+		else:
+			format gui slot 28 of player with leggings of entity
+			
+		if boots of entity is air:
+			format gui slot 37 of player with white stained glass pane named "&eBoots Empty Slot!"
+		else:
+			format gui slot 37 of player with boots of entity
+
+#name
+		format gui slot 22 of player with name tag named "&fHello My Name is:" with lore "&7%entity%"
+		
+
+
+
+
+
+

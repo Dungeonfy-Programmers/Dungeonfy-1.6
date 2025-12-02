@@ -1,0 +1,52 @@
+on death of enderman:
+    chance of 5%:
+        give attacker ender pearl named "&fCooler Ender Pearl"
+        send "&l&5NICE!&r You got a &fCooler Ender Pearl &7(5%%)"
+		
+on death:
+    attacker is player
+    chance of 0.01%:
+        give attacker lantern named "&6Warm Lantern"
+        broadcast "&d%attacker% &fjust dropped a &6Warm Lantern&f! &7(0.01%%)"
+		
+on death:
+    victim is skeleton
+    chance of 5%:
+        give bone named "&dDinosaur Bones" with lore "&7quite intresting." to attacker
+        send message "&6&lBONE! &dDinosaur Bones &7(5%%)" to attacker
+
+#emerald drops
+on death of pig:
+    chance of 10%:
+        drop emerald at event-location
+		
+on death of chicken:
+    chance of 10%:
+        drop emerald at event-location
+		
+on death of zombie:
+    chance of 20%:
+        drop emerald at event-location
+		
+on death of skeleton:
+    chance of 20%:
+        drop emerald at event-location
+
+on death of spider:
+    chance of 50%:
+        drop emerald at event-location
+		
+#diamond drops
+on death of blaze:
+    chance of 10%:
+        drop diamond at event-location
+		
+on death of enderman:
+    chance of 10%:
+        drop diamond at event-location
+		
+on death of slime:
+    chance of 20%:
+        drop emerald at event-location
+		
+

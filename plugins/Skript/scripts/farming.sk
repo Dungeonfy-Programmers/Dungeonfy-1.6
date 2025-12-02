@@ -1,0 +1,50 @@
+#netherwart
+
+on mine of nether wart:
+    wait 5 seconds
+    set event-block to nether wart
+on mine of nether wart:
+     chance of 2%
+     name of player's tool is "&cWart Hoe":
+          give 1 experience bottle to player
+          send "&c&lNICE! &r&fYou got &fExperience Bottle &7(2%%)" to player
+          send title "&fExperience Bottle" with subtitle "&72%%" to player for 3 seconds
+
+#sugar cane
+on break of sugar cane:
+    wait 8 seconds
+    set event-block to sugar cane
+
+on mine of sugar cane:
+     chance of 2%
+     name of player's tool is "&bSugar Cane Hoe":
+          give 1 sugar named "&bI am Speed" with lore "right click to consume to player" to player
+          send "&b&lSweet! &r&fYou got &bI am Speed &7(2%%)" to player
+          send title "&bI am Speed" with subtitle "&72%%" to player for 3 seconds
+on right click:
+      name of player's tool is "&bI am speed":
+            remove 1 sugar from player
+            apply speed 5 to player for 10 seconds
+
+#cactus
+on break of cactus:
+    wait 5 seconds
+    set event-block to cactus
+on break of cactus:
+    chance of 5%:
+        give player green dye named "&dCactus Soul" with lore "&7right click to use"
+        send "&d&lSICK! &r&fYou got &dCactus Soul &7(5%%)" to player
+        send title "&dCactus Soul" with subtitle "&75%%" to player for 3 seconds
+on right click:
+      name of player's tool is "&dCactus Soul":
+            remove 1 green dye from player
+            apply absorption 5 to player for 120 seconds
+on break of cactus:
+    chance of 20%:
+        give player 10 Cactus
+        send "&2&lNICE! &r&fYou got &eBonus Cactus &7(20%%)" to player
+        send title "&eBonus Cactus" with subtitle "&720%%" to player for 1 seconds
+    chance of 5%:
+        give player 64 Cactus
+        send "&c&lEPIC! &r&fYou got &eLots of Bonus Cactus &7(5%%)" to player
+        send title "&eLots of Bonus Cactus" with subtitle "&75%%" to player for 1 seconds

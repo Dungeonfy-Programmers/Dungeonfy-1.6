@@ -1,0 +1,5 @@
+on death:
+    victim is skeleton
+    chance of 5%:
+        give bone named "&dDinosaur Bones" with lore "&7quite intresting." to attacker
+        send message "&6&lBONE! &dDinosaur Bones &7(5%%)" to attacker

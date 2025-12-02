@@ -1,0 +1,40 @@
+variables:
+	{frame} = gray stained glass pane
+
+command /test:
+	trigger:
+		open virtual chest inventory with size 6 named "&4Warp Menu" to player
+		format gui slot 0 and 1 and 2 and 3 and 4 and 5 and 6 and 7 and 8 and 9 and 10 and 11 and 12 and 13 and 14 and 15 and 16 and 17 and 18 and 19 and 20 and 21 and 22 and 23 and 24 and 25 and 26 and 27 and 28 and 29 and 30 and 31 and 32 and 33 and 34 and 35 and 36 and 37 and 38 and 39 and 40  and 41 and 42 and 43 and 44 and 45 and 46 and 47 and 48 and 50 and 51 and 52 and 53 of player with {frame} named " "
+
+		format gui slot 49 of player with barrier named "&4Close" to run:
+			close player's inventory
+
+
+		format gui slot 20 of player with grass block named "&fWarp to &6Spawn" with lore "&8Click to teleport" to run:
+			make player execute command "/execute at @p run tp @p 8.44 24.00 8.47 90 ~"
+			teleport player to location(8.5, 24, 8.5, world)
+			close player's inventory
+
+		format gui slot 22 of player with oak stair named "&7Warp to &6Village" with lore "&8Click to teleport" to run:
+			teleport player to location(-34, 30, -4, world)
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+
+		format gui slot 26 of player with snow block named "&7Warp to &fMountain Range" with lore "&8Click to teleport" to run:
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+			teleport player to location(-161.5, 31, 1, world)
+
+		format gui slot 18 of player with diamond ore named "&cForgotten Caverns" with lore "&7coming soon?"
+		
+		format gui slot 4 of player with cactus named "&7Warp to &6Desert Village" with lore "&8Click to teleport" to run:
+			teleport player to location(98.5, 24, 205, world)
+			play sound "entity.enderman.teleport" with volume 1 and pitch 1 at player
+			
+		format gui slot 42 of player with oak sapling named "&bEnchanted Forest" with lore "&cComing out soon!"
+		
+#road
+
+
+
+
+
+

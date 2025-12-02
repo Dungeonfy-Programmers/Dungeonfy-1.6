@@ -1,0 +1,29 @@
+#crystals
+on damage:
+    victim is end crystal:
+        broadcast "&d%attacker% &fdestroyed an &dEnd Crystal"
+        give attacker 1 nether quartz named "&dCrystal Shard" with lore "&7right click to heal 10 hearts"
+
+on right click:
+    if name of player's tool is "&dCrystal Shard":
+        add 10 to player's health
+        remove 1 nether quartz from player
+
+#dragon loot
+on damage:
+    victim is ender dragon
+    chance of 5%:
+        give attacker netherite scrap named "&dDragon Scale"
+        broadcast "&b%attacker%&f obtained &dDragon Scale &7(5%%)"
+
+on damage:
+    victim is ender dragon
+    chance of 1%:
+        give attacker feather named "&dEnder Feather"
+        broadcast "&b%attacker%&f obtained &dEnder Feather &7(1%%)"
+
+on damage:
+    victim is ender dragon
+    chance of 5%:
+        give attacker end crystal
+        broadcast "&b%attacker%&f obtained &fEnd Crystal &7(5%%)"

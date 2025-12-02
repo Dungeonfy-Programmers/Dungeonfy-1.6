@@ -1,0 +1,29 @@
+#pumpkins
+on mine of pumpkin:
+    cancel event
+    set event-block to air
+    if player have enough space for 1 pumpkin:
+        give 1 pumpkin to player
+    else:
+        message "&4Inventory is full&r"
+        send title "&4Inventory is full&r" to player for 3 seconds
+        drop pumpkin at event-block
+    wait 4 seconds
+    set event-block to pumpkin
+on mine of pumpkin:
+    chance of 1%:
+        name of player's tool is "&6Pumpkin Hatchet"
+        give 64 pumpkins to player
+        send "&e&lBONUS! &r&fYou got 64 bonus &6Pumpkins &7(1%%)" to player
+        send title "&6BONUS PUMPKINS" with subtitle "&71%%" to player for 3 seconds
+on mine of pumpkin:
+    chance of .5%:
+        name of player's tool is "&6Pumpkin Hatchet"
+        give 1 pumpkin pie named "&6Sweet Pie" with lore "&7right click to consume" to player
+        send "&e&lYUM! &r&fYou got &6 Sweet Pie &7(.5%%)" to player
+        send title "&6SWEET PIE" with subtitle "&7.5%%" to player for 3 seconds
+on right click:
+      name of player's tool is "&6Sweet Pie":
+            remove 1 pumpkin pie from player
+            apply speed 2 to player for 120 seconds
+            apply absorption 3 to player for 120 seconds

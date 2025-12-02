@@ -1,0 +1,192 @@
+#ice regen system
+on break of ice:
+    set event-block to bedrock
+    wait 5 seconds
+    set event-block to ice
+on break of packed ice:
+    set event-block to bedrock
+    wait 5 seconds
+    set event-block to packed ice
+on break of blue ice:
+    set event-block to bedrock
+    wait 5 seconds
+    set event-block to blue ice
+
+#other stuff
+on break of oak log:
+    wait 5 seconds
+    set event-block to oak log
+on break of jungle leaves:
+    wait 5 seconds
+    set event-block to jungle leaves
+
+#end blocks
+on break of end stone:
+    set event-block to bedrock
+    wait 5 seconds
+    set event-block to end stone
+on break of purple wool:
+    cancel event
+    drop purple glazed terracotta named "&dEnderite" at event-location
+    set event-block to bedrock
+    wait 10 seconds
+    set event-block to purple wool
+on walk on purple wool:
+    damage player by 1
+on walk on purple concrete powder:
+    damage player by 1
+on break of purple concrete powder:
+    cancel event
+    drop purple glazed terracotta named "&dEnderite" at event-location
+    set event-block to bedrock
+    wait 10 seconds
+    set event-block to purple concrete powder
+	
+on break of stripped warped stem:
+    wait 10 seconds
+    set event-block to stripped warped stem
+
+#frozen giant
+on damage:
+    victim is giant
+    if attacker is player:
+        damage attacker by damage * 0.2
+
+#archaeology
+on break of coarse dirt:
+    set event-block to bedrock
+    wait 5 seconds
+    set event-block to coarse dirt
+	
+#warped wood
+on break of stripped warped stem:
+    wait 5 seconds
+    set event-block to stripped warped stem
+
+#universal unbreaking
+on item damage:
+    cancel event
+
+#rock mining
+on break of stone button:
+    cancel event
+    drop firework star named "&fRock"
+
+on break of coal ore:
+    set event-block to bedrock
+    wait 2 seconds
+    set event-block to coal ore
+
+on break of iron ore:
+    cancel event
+    give iron ingot to player
+    set event-block to bedrock
+    wait 3 seconds
+    set event-block to iron ore
+	
+on break of gray concrete:
+    cancel event
+    set event-block to water
+    give player 1 gray concrete named "&fDeep Stone" with lore "&7powerful stone found in the depths of the sea"
+    wait 60 seconds
+    set event-block to gray concrete
+	
+#candy blocks
+on break of pink concrete:
+    set event-block to bedrock
+    wait 5 seconds
+    set event-block to pink concrete
+	
+on break of pink glazed terracotta:
+    set event-block to bedrock
+    wait 5 seconds
+    set event-block to pink glazed terracotta
+	
+#ruby
+on break of red stained glass:
+    drop red stained glass named "&fRuby Crystal" at event-location
+    drop redstone named "&fRuby Powder" at event-location
+    wait 5 seconds
+    set event-block to red stained glass
+	
+on break of red stained glass pane:
+    drop red stained glass named "&fRuby Crystal" at event-location
+    drop redstone named "&fRuby Powder" at event-location
+    wait 5 seconds
+    set event-block to red stained glass pane
+	
+on break of red stained glass pane:
+    chance of 50%:
+        drop redstone named "&fRuby Powder" at event-location
+		
+on break of red stained glass:
+    chance of 50%:
+        drop redstone named "&fRuby Powder" at event-location
+
+#sapphire
+on break of light blue stained glass:
+    drop light blue stained glass named "&fSapphire Crystal" at event-location
+    wait 5 seconds
+    set event-block to light blue stained glass
+	
+on break of light blue glass pane:
+    drop light blue stained glass named "&fSapphire Crystal" at event-location
+    wait 5 seconds
+    set event-block to light blue stained glass pane
+	
+#amethyst
+on break of purple stained glass:
+    drop purple stained glass named "&fAmethyst Crystal" at event-location
+    wait 5 seconds
+    set event-block to purple stained glass
+	
+on break of purple stained glass pane:
+    drop purple stained glass named "&fAmethyst Crystal" at event-location
+    wait 5 seconds
+    set event-block to purple stained glass pane
+	
+#amber
+on break of orange stained glass:
+    drop orange stained glass named "&fAmber Crystal" at event-location
+    wait 5 seconds
+    set event-block to orange stained glass
+	
+on break of orange stained glass pane:
+    drop orange stained glass named "&fAmber Crystal" at event-location
+    wait 5 seconds
+    set event-block to orange stained glass pane
+	
+#jade
+on break of lime stained glass:
+    drop lime stained glass named "&fJade Crystal" at event-location
+    wait 5 seconds
+    set event-block to lime stained glass
+	
+on break of lime stained glass pane:
+    drop lime stained glass named "&fJade Crystal" at event-location
+    wait 5 seconds
+    set event-block to lime stained glass pane
+	
+#hematite
+on break of black stained glass:
+    drop black stained glass named "&fHematite Crystal" at event-location
+    wait 5 seconds
+    set event-block to black stained glass
+	
+on break of black stained glass pane:
+    drop black stained glass named "&fHematite Crystal" at event-location
+    wait 5 seconds
+    set event-block to black stained glass pane
+	
+#quartz
+on break of white stained glass:
+    drop white stained glass named "&fQuartz Crystal" at event-location
+    wait 5 seconds
+    set event-block to white stained glass
+	
+on break of white stained glass pane:
+    drop white stained glass named "&fQuartz Crystal" at event-location
+    wait 5 seconds
+    set event-block to white stained glass pane
+	
+	

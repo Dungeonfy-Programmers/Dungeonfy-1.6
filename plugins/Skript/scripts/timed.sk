@@ -1,0 +1,4 @@
+every 120 seconds:
+    make console execute command "/setblock 247 55 -228 redstone_block"
+    wait 2 seconds
+    make console execute command "/setblock 247 55 -228 air"

@@ -1,0 +1,94 @@
+on chat:
+    if name of player is "Snegole":
+        cancel event
+        broadcast "&b[&bPOG&1+&b] %player% &0[⚔]&f: &f%message%"
+    if name of player is "En0ok":
+        cancel event
+        broadcast "&c[&fYOUTUBE&c] %player% &0[⚔]&f: &f%message%"
+    if name of player is "Arkton_":
+        cancel event
+        broadcast "&c[ADMIN&c] %player% &0[⚔]&f: &f%message%"
+    if name of player is "stoopi_poopy":
+        cancel event
+        broadcast "&c[ADMIN&0++++&c] %player% &0[⚔]&f: &f%message%"
+    if name of player is "ScootDaddy":
+        cancel event
+        broadcast "&c[ADMIN] %player%&f: &f%message%"
+    if name of player is "Cosmoz_":
+        cancel event
+        broadcast "&c[ADMIN&c] %player%&f: &f%message%"
+    if name of player is "PollyPeppers":
+        cancel event
+        broadcast "&c[ADMIN&c] %player%&f: &f%message%"
+    if name of player is "Wetwhale453":
+        cancel event
+        broadcast "&9[&3Whale&9] %player% &0[⚔]&f: &f%player%"
+    if name of player is "duckish_":
+        cancel event
+        broadcast "&6[DUCK&0++&6] %player%&f: &f%message%"	
+    if name of player is "Dr_b0nE":
+        cancel event
+        broadcast "&c[ADMIN&9+&c] %player%&f: &f%message%"
+    if name of player is "Xceislor":
+        cancel event
+        broadcast "&6[&6POG&0++&6] %player% &0[⚔]&f: &f%message%"
+    if name of player is "Thiezie":
+        cancel event
+        broadcast "&6[&6POG&d++&6] %player%&f: &f%message%"
+    if name of player is "Quackless":
+        cancel event
+        broadcast "&6[DUCK&6] %player%&f: &f%message%"
+    if name of player is "ChunkyNatjo":
+        cancel event
+        broadcast "&b[POG&9+&b] %player%&f: &f%message%"
+    if name of player is "BMW101":
+        cancel event
+        broadcast "&6[&6POG&0++&6] %player%&f: &f%message%"
+    if name of player is "Andy1515":
+        cancel event
+        broadcast "&b[POG&9+&b] %player%&f: &f%message%"
+    if name of player is "STR_Wolfy":
+        cancel event
+        broadcast "&b[POG&0+&b] %player%&f: &f%message%"
+    if name of player is "staddr":
+        cancel event
+        broadcast "&b[POG&d+&b] %player%&f: &f%message%"
+    if name of player is "TheEpicRedstone":
+        cancel event
+        broadcast "&b[POG&d+&b] %player%&f: &f%message%"
+    if name of player is "BowBear10":
+        cancel event
+        broadcast "&b[POG&6+&b] %player%&f: &f%message%"
+    if name of player is "The_Hax_Master":
+        cancel event
+        broadcast "&d[PIG&b+++&d] %player% &0[⚔]&f: &f%message%"
+    if name of player is "Cintar":
+        cancel event
+        broadcast "&2[OG] %player%&f: &f%message%"
+		
+every 120 seconds:
+    broadcast "&eYou are currently playing &bdungeonfy.minehut.gg"
+
+#playtime rewards
+every 600 seconds:
+    loop all players:
+        send message "&a+4 Emeralds &6+1 Clock Parts &e(Time Played)" to loop-player
+        give 4 emeralds to loop-player
+        give 1 comparator named "&6Clock Parts" with lore "&7used to buy cool cosmetic items" to loop-player
+
+every 3600 seconds:
+    loop all players:
+        send message "&b+8 Diamonds &6+2 Clock Parts &e(Time Played)" to loop-player
+        give 8 diamonds to loop-player
+        give 2 comparator named "&6Clock Parts" with lore "&7used to buy cool cosmetic items" to loop-player
+
+
+every 300 seconds:
+    broadcast "&fYou can check out our discord:&b https://discord.gg/yhw4ajkCu8"
+    broadcast "&fWe'll be hosting &6giveaways &rand announcing new &dudpates &rthere :)"
+	
+every 600 seconds:
+    broadcast "&eKilling all &dPigs &eand &fChickens &ein 10 seconds!"
+    wait 5 seconds
+    make console execute command "/kill @e[type=pig]"
+    make console execute command "/kill @e[type=chicken]"

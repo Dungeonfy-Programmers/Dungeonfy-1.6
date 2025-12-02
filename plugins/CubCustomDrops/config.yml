@@ -1,0 +1,1722 @@
+CubCustomDrops:
+  mobNames:
+    key:
+      '0': §aWither skeleton
+      '1': §aHoglin
+      '2': §aZombie Horse
+      '3': §aBlaze
+      '4': §aIllusioner
+      '5': §aElder Guardian
+      '6': §aZombie
+      '7': §aZombie Villager
+      '8': §aRavager
+      '9': §aSkeleton
+      '10': §aZombie pigman
+      '11': §aHusk
+      '12': §aEnderman
+      '13': §aBee
+      '14': §aZoglin
+      '15': §aPhantom
+      '16': §aWither
+      '17': §aWitch
+    get:
+      '0':
+        Name: §aWither skeleton
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: BONE
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Bone Club","color":"white","bold":true}'
+                lore:
+                - '{"text":"Smash Your Enemies With This Primitive Bone Club! ","bold":true,"italic":true}'
+                attribute-modifiers:
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 43.0
+                    name: generic.attack_damage
+                    slot: HAND
+                    uuid: 0bbcc3a3-23c2-4db0-938c-386b83088a00
+                    operation: 0
+                  GENERIC_ATTACK_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: -0.9
+                    name: generic.attack_speed
+                    slot: HAND
+                    uuid: 59e23113-42b7-4a4c-8fa7-7d8e3ea344c9
+                    operation: 1
+                ItemFlags:
+                - HIDE_ENCHANTS
+                - HIDE_UNBREAKABLE
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id002
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 200
+            WorldOverride: false
+      '1':
+        Name: §aHoglin
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: BOW
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Archer''s Dream","color":"light_purple","italic":false}'
+                lore:
+                - '{"text":"Item Ability: Magna Sagitta","color":"gold","italic":false}'
+                enchants:
+                  ARROW_FIRE: 1
+                  ARROW_INFINITE: 1
+                  ARROW_DAMAGE: 10
+                attribute-modifiers:
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 45.0
+                    name: generic.attack_damage
+                    slot: HAND
+                    uuid: d7f78e1f-838c-4e36-980d-db858aed332c
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 50.0
+                    name: generic.knockback_resistance
+                    slot: HAND
+                    uuid: 96879b1a-1c3b-4742-b2fc-1403a4874faf
+                    operation: 1
+                Unbreakable: true
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id001
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 3000
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_HELMET
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Witherien''s Fury","color":"light_purple","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Item Ability: Night Vision (Right Click)","color":"gold","bold":false,"italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 36172d49-172d-415a-8b42-097b354a53ad
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.attack_damage
+                    slot: HEAD
+                    uuid: 37a48b02-8dfc-41e7-8036-9ca45b3cc264
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor
+                    slot: HEAD
+                    uuid: 2c55a52f-729a-4604-a178-fabc1f4b782f
+                    operation: 0
+                  GENERIC_ARMOR_TOUGHNESS:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor_toughness
+                    slot: HEAD
+                    uuid: 29913b1c-37d1-49f5-9718-85381290e1ed
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 0.1
+                    name: generic.movement_speed
+                    slot: HEAD
+                    uuid: 6fec17c9-6a06-4304-93e4-282587b0540b
+                    operation: 1
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYGBkYMorY2QAAPgFgboKAAAA
+                color:
+                  ==: Color
+                  RED: 255
+                  BLUE: 150
+                  GREEN: 150
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id001
+            DropChance: 1000
+            WorldOverride: false
+      '2':
+        Name: §aZombie Horse
+      '3':
+        Name: §aIllusioner
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: ENCHANTED_BOOK
+              meta:
+                ==: ItemMeta
+                meta-type: ENCHANTED
+                stored-enchants:
+                  PROTECTION_ENVIRONMENTAL: 4
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id003
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 2000
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: ENCHANTED_BOOK
+              meta:
+                ==: ItemMeta
+                meta-type: ENCHANTED
+                stored-enchants:
+                  DAMAGE_ALL: 5
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 2000
+            WorldOverride: false
+          '2':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: TOTEM_OF_UNDYING
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 4000
+            WorldOverride: false
+          '3':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: EMERALD
+              amount: 8
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 5000
+            WorldOverride: false
+          '4':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: DIAMOND
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 1000
+            WorldOverride: false
+          '5':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: ENCHANTED_BOOK
+              meta:
+                ==: ItemMeta
+                meta-type: ENCHANTED
+                stored-enchants:
+                  DAMAGE_ALL: 6
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id009
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 500
+            WorldOverride: false
+      '5':
+        Name: §aElder Guardian
+        VanillaDrops:
+          '0': ul_void_the_end
+          '1': ul_void
+          '2': ul_void_nether
+      '6':
+        Name: §aZombie
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: WHEAT
+              amount: 3
+            SpawnerDrop: true
+            EggDrop: true
+            NaturalDrop: true
+            BredDrop: true
+            Effect: false
+            EffectColor: &id004
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 333
+            WorldOverride: true
+            Worlds:
+              '0': ul_void
+              '1': ul_void_nether
+              '2': ul_void_the_end
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: IRON_INGOT
+            SpawnerDrop: true
+            EggDrop: true
+            NaturalDrop: true
+            BredDrop: true
+            Effect: true
+            EffectColor: &id005
+              ==: Color
+              RED: 0
+              BLUE: 255
+              GREEN: 255
+            DropChance: 100
+            WorldOverride: true
+          '2':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: WHEAT
+              amount: 2
+            SpawnerDrop: true
+            EggDrop: true
+            NaturalDrop: true
+            BredDrop: true
+            Effect: false
+            EffectColor: *id004
+            DropChance: 333
+            WorldOverride: true
+          '3':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: WHEAT
+            SpawnerDrop: true
+            EggDrop: true
+            NaturalDrop: true
+            BredDrop: true
+            Effect: false
+            EffectColor: *id004
+            DropChance: 933
+            WorldOverride: true
+          '4':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: PLAYER_HEAD
+              meta:
+                ==: ItemMeta
+                meta-type: SKULL
+                display-name: '{"text":"Skulk Skull","italic":false}'
+                lore:
+                - '{"text":"The Remains of an Ancient Creature, long forgotten","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: a1e66168-11a1-4f09-a9e1-346d6edef9a1
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 2.0
+                    name: generic.attack_damage
+                    slot: HEAD
+                    uuid: 74c9aa5a-c770-4745-bd95-99d374d5af76
+                    operation: 0
+                internal: H4sIAAAAAAAAAFVUSY7kBBD0jKalnoaf9MFb2eU6zMHl3eWlvC+cvJT3rbzb/0BCvIEzXHgB3+GA4ET1NAJxylREKDMiD/kCAC/At0Y5VdW1b5O8uj0Dn5SgvgFPTAO15Qvw8sC7Wz/mt+Ez8Dze1nHqb8MLAAAfnoHPRp42wRvy8SfBbUg9Y0gJspQwvREDKI7GcLzgXQD5K8TCWRQVLM+XXLxfUGpQ3fpwtKkm1heVxwSsXShTFvFcSRgJXNn0Pq/HDpwjt0FmC0orkM0Jd1prltYwVOWSaU2RQ9+yNm9sI2kYd7YDXw8m603aGE5nNj8WIXvGUE21FBFPfXYQSSihkcYme5W8kmiMjWvTNaQ39gRoKaUTutKC9qcG0VB1KBOSSCVSapjsXt9T16EEEY3LUWzvwtVWkTDeIwSf8EUstPvkXk8ggejgqzW0gU8Ixo4xc2NyWE1Dt2GwuYHR9m2HY6rMJEzFMHt8HRD5ICOFWCsObBvNyBwyP5WZDNU66/Vog2CJ8E7DNC1Bk1G57VlSsr6YMJx57Q+QbwtObKZ6UC9SEo03P8AZ5gJJAc/L+7jrCnXZmp4ZxLlV7faEn65NSh5xE4EiNJT7cMIdzAqtHDKa3Pcj+qK7NzhuZ286mTYxVgTcjwPoW1fqFZ7BmURFzE+ukwNbo61XtNRds2UH05Ib1oDEcmST92g9rOrUZwFxmfDHseJWVYiYHZgkWk/MGjLCxnFZqEcs7MuI1AUMPhkSjmPHnoy4kc0wh8ou9Fk84xWSSEs3j2sa5oQNp2e6ZmQ+VrT7bDf0OKXxyKajrp6TzC95as/DWEVSVQ74NfeykwvniLHRKkkcWnyYCF3syku3LOu8RpjRfnkGnuygmm4ffrgtbSpQIhQ4cBWheha6ZC7QbSqb3qrSAqIUJSbTMqpsy0WgyDzixdmvq8G3qlLISVygBMwzrYNXeIvieKiHMJDK+ZlqWrBXe7uyZ7mCiIVflJCyCQOVk6nQnLcQ8buQs1Xvsfd9jsiGxXkO/tUonY9gWczbm2+LVeTaXVTb7zt5fYsd6x+dXt14HX5w+zs3vPl8y2QaUKX+H3vT21tICamak3nA61BEt7OE/jdDquEurO0iqtk6prDJd7U55uzDVx8Ggfm19ciUYr4j70otYIrJLCrtYX5hYV6hYYpjl36hLcqjl2trVTnmoJp2odDk5tV6Lhca5JlZ7XMW4tXaKiOPTGn71VuiPSoPXRLtyxcA+Ab4KMSPN/PpR/fnpz9+4//6/rvf119+/ZMDgL8BCSi2gbYEAAA=
+                skull-owner: En0ok
+            SpawnerDrop: true
+            EggDrop: true
+            NaturalDrop: true
+            BredDrop: true
+            Effect: true
+            EffectColor:
+              ==: Color
+              RED: 128
+              BLUE: 128
+              GREEN: 0
+            DropChance: 50
+            WorldOverride: true
+            Worlds:
+              '0': ul_void
+              '1': ul_void_nether
+              '2': ul_void_the_end
+          '5':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_HELMET
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Zombie Helmet","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 4.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 4358b6e6-3647-48f5-b9e2-f5c8dc909488
+                    operation: 0
+                ItemFlags:
+                - HIDE_DYE
+                color:
+                  ==: Color
+                  RED: 0
+                  BLUE: 0
+                  GREEN: 100
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id005
+            DropChance: 200
+            WorldOverride: false
+          '6':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_CHESTPLATE
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Zombie Chestplate","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 4.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 4358b6e6-3647-48f5-b9e2-f5c8dc909488
+                    operation: 0
+                ItemFlags:
+                - HIDE_DYE
+                color:
+                  ==: Color
+                  RED: 0
+                  BLUE: 0
+                  GREEN: 100
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id005
+            DropChance: 200
+            WorldOverride: false
+          '7':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_LEGGINGS
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Zombie Pants","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 4.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 4358b6e6-3647-48f5-b9e2-f5c8dc909488
+                    operation: 0
+                ItemFlags:
+                - HIDE_DYE
+                color:
+                  ==: Color
+                  RED: 0
+                  BLUE: 0
+                  GREEN: 100
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id005
+            DropChance: 200
+            WorldOverride: false
+          '8':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_BOOTS
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Zombie Boots","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 4.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 4358b6e6-3647-48f5-b9e2-f5c8dc909488
+                    operation: 0
+                ItemFlags:
+                - HIDE_DYE
+                color:
+                  ==: Color
+                  RED: 0
+                  BLUE: 0
+                  GREEN: 100
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id005
+            DropChance: 200
+            WorldOverride: false
+          '9':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: EMERALD
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id006
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 10
+            WorldOverride: false
+          '10':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: GOLDEN_APPLE
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id006
+            DropChance: 10
+            WorldOverride: false
+          '11':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: GOLDEN_SWORD
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '"Smiter T1"'
+                lore:
+                - '"Powerful against undead mobs"'
+                enchants:
+                  DAMAGE_UNDEAD: 1
+                  DURABILITY: 3
+                Damage: 1
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id006
+            DropChance: 100
+            WorldOverride: false
+          '12':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: IRON_SWORD
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '"Smiter T2"'
+                lore:
+                - '"Very powerful against undead mobs"'
+                enchants:
+                  DAMAGE_UNDEAD: 2
+                  DURABILITY: 3
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id006
+            DropChance: 70
+            WorldOverride: false
+          '13':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: DIAMOND_SWORD
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '"Smiter T3"'
+                lore:
+                - '"Extremely OP against undead mobs"'
+                enchants:
+                  DAMAGE_UNDEAD: 3
+                  DURABILITY: 3
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id006
+            DropChance: 6
+            WorldOverride: false
+          '14':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: STONE_SWORD
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id007
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 0
+            WorldOverride: false
+          '15':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: IRON_SWORD
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '"Sharpened Knife"'
+                enchants:
+                  DAMAGE_ALL: 3
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id007
+            DropChance: 200
+            WorldOverride: false
+          '16':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: PAPER
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"extra":[{"bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false,"color":"dark_purple","text":"Warp
+                  to Graveyard"}],"text":""}'
+                enchants:
+                  KNOCKBACK: 1
+                internal: H4sIAAAAAAAAAONiYGBkYCopYGQAALHOqIEKAAAA
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor:
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 500
+            WorldOverride: false
+      '7':
+        Name: §aZombie Villager
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: IRON_HELMET
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Everest Helmet","color":"yellow","italic":false}'
+                lore:
+                - '{"text":"Used to climb peaks","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 18.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 24e387ac-f7b9-4bd0-885a-33235495f836
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 6.0
+                    name: generic.attack_damage
+                    slot: HEAD
+                    uuid: 28fdfa9d-6622-4f41-bbc7-51e8fa6a0a62
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.knockback_resistance
+                    slot: HEAD
+                    uuid: 0c008c3d-6dd1-4cfd-abff-d714e5bac0b4
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 12.0
+                    name: generic.armor
+                    slot: HEAD
+                    uuid: 508d588d-e250-4a7b-85f9-5e39111f17ff
+                    operation: 0
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                Unbreakable: true
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id008
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 1000
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: IRON_CHESTPLATE
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Everest Jacket","color":"yellow","italic":false}'
+                lore:
+                - '{"text":"Used to climb peaks","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 24.0
+                    name: generic.max_health
+                    slot: CHEST
+                    uuid: 24e387ac-f7b9-4bd0-885a-33235495f836
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 8.0
+                    name: generic.attack_damage
+                    slot: CHEST
+                    uuid: 28fdfa9d-6622-4f41-bbc7-51e8fa6a0a62
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.knockback_resistance
+                    slot: CHEST
+                    uuid: 0c008c3d-6dd1-4cfd-abff-d714e5bac0b4
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 12.0
+                    name: generic.armor
+                    slot: CHEST
+                    uuid: 508d588d-e250-4a7b-85f9-5e39111f17ff
+                    operation: 0
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                Unbreakable: true
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id008
+            DropChance: 1000
+            WorldOverride: false
+          '2':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: IRON_LEGGINGS
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Everest Pants","color":"yellow","italic":false}'
+                lore:
+                - '{"text":"Used to climb peaks","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.max_health
+                    slot: LEGS
+                    uuid: 24e387ac-f7b9-4bd0-885a-33235495f836
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.attack_damage
+                    slot: LEGS
+                    uuid: 28fdfa9d-6622-4f41-bbc7-51e8fa6a0a62
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.knockback_resistance
+                    slot: LEGS
+                    uuid: 0c008c3d-6dd1-4cfd-abff-d714e5bac0b4
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 12.0
+                    name: generic.armor
+                    slot: LEGS
+                    uuid: 508d588d-e250-4a7b-85f9-5e39111f17ff
+                    operation: 0
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                Unbreakable: true
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id008
+            DropChance: 1000
+            WorldOverride: false
+          '3':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: IRON_BOOTS
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Everest Boots","color":"yellow","italic":false}'
+                lore:
+                - '{"text":"Used to climb peaks","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 16.0
+                    name: generic.max_health
+                    slot: FEET
+                    uuid: 24e387ac-f7b9-4bd0-885a-33235495f836
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 6.0
+                    name: generic.attack_damage
+                    slot: FEET
+                    uuid: 28fdfa9d-6622-4f41-bbc7-51e8fa6a0a62
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.knockback_resistance
+                    slot: FEET
+                    uuid: 0c008c3d-6dd1-4cfd-abff-d714e5bac0b4
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor
+                    slot: FEET
+                    uuid: 508d588d-e250-4a7b-85f9-5e39111f17ff
+                    operation: 0
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                Unbreakable: true
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id008
+            DropChance: 1000
+            WorldOverride: false
+      '8':
+        Name: §aRavager
+        VanillaDrops:
+          '0': ul_void_nether
+          '1': ul_void_the_end
+          '2': ul_void
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_CHESTPLATE
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Tingly Chestplate","color":"yellow","bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false}'
+                lore:
+                - '{"text":"The Remains of the Tingly Beast","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.max_health
+                    slot: CHEST
+                    uuid: b4b55613-3097-4ba3-b3a8-7befbc0bbe5f
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 6.0
+                    name: generic.attack_damage
+                    slot: CHEST
+                    uuid: ce02844f-4757-40f5-8fd6-8dc911657586
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 2.0
+                    name: generic.knockback_resistance
+                    slot: CHEST
+                    uuid: 78d2340e-88da-4931-a2ca-02d69220081c
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 1.0
+                    name: generic.movement_speed
+                    slot: CHEST
+                    uuid: 9c26846e-1944-44aa-8439-e8ef807a1203
+                    operation: 1
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                - HIDE_DYE
+                Unbreakable: true
+                color:
+                  ==: Color
+                  RED: 204
+                  BLUE: 204
+                  GREEN: 204
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 2000
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_LEGGINGS
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Tingly Pants","color":"yellow","bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false}'
+                lore:
+                - '{"text":"The Remains of the Tingly Beast","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.max_health
+                    slot: LEGS
+                    uuid: b4b55613-3097-4ba3-b3a8-7befbc0bbe5f
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 4.0
+                    name: generic.attack_damage
+                    slot: LEGS
+                    uuid: ce02844f-4757-40f5-8fd6-8dc911657586
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 1.0
+                    name: generic.knockback_resistance
+                    slot: LEGS
+                    uuid: 78d2340e-88da-4931-a2ca-02d69220081c
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 1.0
+                    name: generic.movement_speed
+                    slot: LEGS
+                    uuid: 9c26846e-1944-44aa-8439-e8ef807a1203
+                    operation: 1
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                - HIDE_DYE
+                Unbreakable: true
+                color:
+                  ==: Color
+                  RED: 255
+                  BLUE: 255
+                  GREEN: 255
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 2000
+            WorldOverride: false
+          '2':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_BOOTS
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Tingly Boots","color":"yellow","bold":false,"italic":false,"underlined":false,"strikethrough":false,"obfuscated":false}'
+                lore:
+                - '{"text":"The Remains of the Tingly Beast","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 12.0
+                    name: generic.max_health
+                    slot: FEET
+                    uuid: b4b55613-3097-4ba3-b3a8-7befbc0bbe5f
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 4.0
+                    name: generic.attack_damage
+                    slot: FEET
+                    uuid: ce02844f-4757-40f5-8fd6-8dc911657586
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 1.0
+                    name: generic.knockback_resistance
+                    slot: FEET
+                    uuid: 78d2340e-88da-4931-a2ca-02d69220081c
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 2.0
+                    name: generic.movement_speed
+                    slot: FEET
+                    uuid: 9c26846e-1944-44aa-8439-e8ef807a1203
+                    operation: 1
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                - HIDE_DYE
+                Unbreakable: true
+                color:
+                  ==: Color
+                  RED: 219
+                  BLUE: 219
+                  GREEN: 219
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 3000
+            WorldOverride: false
+          '3':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: STONE_SWORD
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Tingly Sword","color":"yellow","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Item Ability: I Am Speeeeeeeed (Right Click)","color":"gold","bold":false,"italic":false}'
+                attribute-modifiers:
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 2.0
+                    name: generic.attack_damage
+                    slot: HAND
+                    uuid: 119c3ae0-0651-4ee4-9567-8125e9ed8d96
+                    operation: 0
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYGBkYCvJzEvPqWRkAAAYfAutDgAAAA==
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id009
+            DropChance: 1000
+            WorldOverride: false
+          '4':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_HELMET
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Tingly Helmet","color":"yellow","italic":false}'
+                lore:
+                - '{"text":"The Remains of the Tingly Beast","color":"gold","italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 12.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: f8a80a93-e732-459f-96d3-f08a8154f403
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 4.0
+                    name: generic.attack_damage
+                    slot: HEAD
+                    uuid: 3f6725c3-dc41-4e27-86c7-acd560d54cc6
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.knockback_resistance
+                    slot: HEAD
+                    uuid: ecc22379-4377-488f-bc30-3245a9e91554
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 2.0
+                    name: generic.movement_speed
+                    slot: HEAD
+                    uuid: 91368949-bbff-4f4f-abf9-e5bcf200e5fe
+                    operation: 0
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                - HIDE_DYE
+                Unbreakable: true
+                color:
+                  ==: Color
+                  RED: 184
+                  BLUE: 184
+                  GREEN: 184
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id009
+            DropChance: 2000
+            WorldOverride: false
+      '9':
+        Name: §aSkeleton
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: BOOK
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '[{"text":"Ebook","bold":true,"color":"red"}]'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.max_health
+                    slot: OFF_HAND
+                    uuid: fffd0fac-ffff-0df5-fffd-8871ff6302d4
+                    operation: 0
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id006
+            DropChance: 1100
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: BOW
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                enchants:
+                  ARROW_INFINITE: 1
+                repair-cost: 1
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor:
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 20
+            WorldOverride: false
+      '10':
+        Name: §aZombie pigman
+        VanillaDrops:
+          '0': ul_void_the_end
+          '1': ul_void_nether
+          '2': ul_void
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: SHIELD
+              meta:
+                ==: ItemMeta
+                meta-type: TILE_ENTITY
+                display-name: '{"text":"Sun Disc","color":"light_purple","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Item Ability: Aten''s Blessing","color":"gold","bold":false,"italic":false}'
+                enchants:
+                  DURABILITY: 1
+                attribute-modifiers:
+                  GENERIC_ARMOR_TOUGHNESS:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 0.5
+                    name: generic.armor_toughness
+                    slot: OFF_HAND
+                    uuid: 858dcba6-fe52-46ee-aba1-e8226ada18e8
+                    operation: 1
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: -0.3
+                    name: generic.knockback_resistance
+                    slot: OFF_HAND
+                    uuid: 0076f89f-9a44-4ee0-a8ac-502af4638622
+                    operation: 1
+                ItemFlags:
+                - HIDE_ENCHANTS
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYOBi4HPKyU/Ods0rySypDElMZ2ZgcUosTmVgYGDkZOAISCwpSS3KK+YC8TkY2KF8Bub0okRmBlbn/Jz8IqAUCxADANMjswVNAAAA
+                blockMaterial: SHIELD
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: &id010
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 3000
+            WorldOverride: false
+      '11':
+        Name: §aHusk
+      '12':
+        Name: §aEnderman
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: END_PORTAL_FRAME
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id010
+            DropChance: 200
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: END_ROD
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id010
+            DropChance: 500
+            WorldOverride: false
+      '13':
+        Name: §aBee
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: DIAMOND_CHESTPLATE
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Purified Chestplate","color":"light_purple","italic":false}'
+                lore:
+                - '{"text":"Item Ability: Puritan''s Power (Right Click)","color":"gold","italic":false}'
+                enchants:
+                  PROTECTION_ENVIRONMENTAL: 6
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYGBkYE0sys0vYmQAALN3q7UNAAAA
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id001
+            DropChance: 10000
+            WorldOverride: false
+      '14':
+        Name: §aZoglin
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: BOW
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Archer''s Dream","color":"light_purple","italic":false}'
+                lore:
+                - '{"text":"Item Ability: Magna Sagitta","color":"gold","italic":false}'
+                enchants:
+                  ARROW_FIRE: 1
+                  ARROW_INFINITE: 1
+                  ARROW_DAMAGE: 10
+                attribute-modifiers:
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 45.0
+                    name: generic.attack_damage
+                    slot: HAND
+                    uuid: d7f78e1f-838c-4e36-980d-db858aed332c
+                    operation: 0
+                  GENERIC_KNOCKBACK_RESISTANCE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 50.0
+                    name: generic.knockback_resistance
+                    slot: HAND
+                    uuid: 96879b1a-1c3b-4742-b2fc-1403a4874faf
+                    operation: 1
+                Unbreakable: true
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id008
+            DropChance: 3500
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_HELMET
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Witherien''s Fury","color":"light_purple","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Item Ability: Night Vision (Right Click)","color":"gold","bold":false,"italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 36172d49-172d-415a-8b42-097b354a53ad
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.attack_damage
+                    slot: HEAD
+                    uuid: 37a48b02-8dfc-41e7-8036-9ca45b3cc264
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor
+                    slot: HEAD
+                    uuid: 2c55a52f-729a-4604-a178-fabc1f4b782f
+                    operation: 0
+                  GENERIC_ARMOR_TOUGHNESS:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor_toughness
+                    slot: HEAD
+                    uuid: 29913b1c-37d1-49f5-9718-85381290e1ed
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 0.1
+                    name: generic.movement_speed
+                    slot: HEAD
+                    uuid: 6fec17c9-6a06-4304-93e4-282587b0540b
+                    operation: 1
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYGBkYMorY2QAAPgFgboKAAAA
+                color:
+                  ==: Color
+                  RED: 255
+                  BLUE: 150
+                  GREEN: 150
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id008
+            DropChance: 0
+            WorldOverride: false
+      '15':
+        Name: §aPhantom
+        VanillaDrops:
+          '0': ul_void_the_end
+          '1': ul_void_nether
+          '2': ul_void
+      '16':
+        Name: §aWither
+        CustomDrops:
+          '0':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: EMERALD
+              amount: 32
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id006
+            DropChance: 10000
+            WorldOverride: false
+          '1':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: TOTEM_OF_UNDYING
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 10000
+            WorldOverride: false
+          '2':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: NETHERITE_HOE
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Decayed Scythe","color":"light_purple","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Right Click: Death Wish","color":"gold","bold":false,"italic":false}'
+                enchants:
+                  DURABILITY: 1
+                attribute-modifiers:
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 30.0
+                    name: generic.attack_damage
+                    slot: HAND
+                    uuid: 6eb3fbde-b5fe-4b28-ac8e-dfe485382034
+                    operation: 0
+                ItemFlags:
+                - HIDE_ENCHANTS
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYGBkYE1LzEsvZmQAAAABmHYNAAAA
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id003
+            DropChance: 1000
+            WorldOverride: false
+          '3':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_HELMET
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Witherien''s Fury","color":"light_purple","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Item Ability: Night Vision (Right Click)","color":"gold","bold":false,"italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: 36172d49-172d-415a-8b42-097b354a53ad
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.attack_damage
+                    slot: HEAD
+                    uuid: 37a48b02-8dfc-41e7-8036-9ca45b3cc264
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor
+                    slot: HEAD
+                    uuid: 2c55a52f-729a-4604-a178-fabc1f4b782f
+                    operation: 0
+                  GENERIC_ARMOR_TOUGHNESS:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor_toughness
+                    slot: HEAD
+                    uuid: 29913b1c-37d1-49f5-9718-85381290e1ed
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 0.1
+                    name: generic.movement_speed
+                    slot: HEAD
+                    uuid: 6fec17c9-6a06-4304-93e4-282587b0540b
+                    operation: 1
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYGBkYMorY2QAAPgFgboKAAAA
+                color:
+                  ==: Color
+                  RED: 255
+                  BLUE: 150
+                  GREEN: 150
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor:
+              ==: Color
+              RED: 0
+              BLUE: 0
+              GREEN: 255
+            DropChance: 500
+            WorldOverride: false
+          '4':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: NETHERITE_SWORD
+              meta:
+                ==: ItemMeta
+                meta-type: UNSPECIFIC
+                display-name: '{"text":"Dagger of the Dead","color":"light_purple","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Right Click: Witherien''s Wrath","color":"gold","bold":false,"italic":false}'
+                enchants:
+                  DAMAGE_UNDEAD: 6
+                attribute-modifiers:
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 70.0
+                    name: generic.attack_damage
+                    slot: HAND
+                    uuid: 6e6612cf-d063-4a83-8659-0e9a1b490661
+                    operation: 0
+                ItemFlags:
+                - HIDE_ENCHANTS
+                Unbreakable: true
+                internal: H4sIAAAAAAAAAONiYGBkYE7JTWdkAADviWsyCwAAAA==
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id009
+            DropChance: 2500
+            WorldOverride: false
+          '5':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_CHESTPLATE
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Necromancer''s Chestplate","color":"light_purple","bold":false,"italic":false}'
+                lore:
+                - '{"text":"Item Ability: The Swordsman in Orange","color":"gold","bold":false,"italic":false}'
+                attribute-modifiers:
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor
+                    slot: CHEST
+                    uuid: ece32968-9906-4e42-9c61-f75fd65bf1ed
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 0.5
+                    name: generic.attack_damage
+                    slot: CHEST
+                    uuid: 3826ce07-fd30-4933-a9b8-814664c73c89
+                    operation: 1
+                ItemFlags:
+                - HIDE_DYE
+                Unbreakable: true
+                color:
+                  ==: Color
+                  RED: 255
+                  BLUE: 125
+                  GREEN: 194
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id009
+            DropChance: 880
+            WorldOverride: false
+          '6':
+            Drop:
+              ==: org.bukkit.inventory.ItemStack
+              v: 2586
+              type: LEATHER_HELMET
+              meta:
+                ==: ItemMeta
+                meta-type: LEATHER_ARMOR
+                display-name: '{"text":"Witherien''s Fury ✪✪✪✪✪","color":"light_purple","italic":false}'
+                lore:
+                - '{"text":"Item Ability: Night Vision (Right Click)","color":"dark_purple","bold":false,"italic":false}'
+                attribute-modifiers:
+                  GENERIC_MAX_HEALTH:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.max_health
+                    slot: HEAD
+                    uuid: b32cf678-cd32-46db-bada-93878a6d7024
+                    operation: 0
+                  GENERIC_ATTACK_DAMAGE:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 20.0
+                    name: generic.attack_damage
+                    slot: HEAD
+                    uuid: 8dcb5092-82f2-4204-aedc-5040fa297d2d
+                    operation: 0
+                  GENERIC_ARMOR_TOUGHNESS:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor_toughness
+                    slot: HEAD
+                    uuid: 0fb64097-9aec-40e1-99ab-ea5b985a2c0a
+                    operation: 0
+                  GENERIC_ARMOR:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 10.0
+                    name: generic.armor
+                    slot: HEAD
+                    uuid: 2ffbe6b8-74d4-44a8-8d6a-4926cbe548c7
+                    operation: 0
+                  GENERIC_MOVEMENT_SPEED:
+                  - ==: org.bukkit.attribute.AttributeModifier
+                    amount: 0.2
+                    name: generic.movement_speed
+                    slot: HEAD
+                    uuid: 914c444e-f6c9-4fe7-b368-9a910d4221d4
+                    operation: 1
+                ItemFlags:
+                - HIDE_UNBREAKABLE
+                - HIDE_DYE
+                Unbreakable: true
+                color:
+                  ==: Color
+                  RED: 255
+                  BLUE: 79
+                  GREEN: 79
+            SpawnerDrop: false
+            EggDrop: false
+            NaturalDrop: true
+            BredDrop: false
+            Effect: true
+            EffectColor: *id009
+            DropChance: 1
+            WorldOverride: false
+      '17':
+        Name: §aWitch
+        VanillaDrops:
+          '0': ul_void_the_end
+          '1': ul_void_nether
+          '2': ul_void
+  globalSettings:
+    LootingMultiplier: false
+    LootingAll: true
+    LootingM: 15
+    LootingA: 30
+    FortuneMultiplier: false
+    FortuneAll: true
+    FortuneM: 15
+    FortuneA: 30
+    GlobalWorlds:
+      '0': ul_void_nether
+      '1': ul_void
+      '2': ul_void_the_end
+    LoadedOnce: true
+  afkFarm: false

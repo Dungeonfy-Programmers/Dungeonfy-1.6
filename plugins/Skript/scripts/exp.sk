@@ -1,0 +1,14 @@
+#kills
+on death:
+  if attacker is a player:
+    if {kills.%attacker%} isn't set:
+      set {kills.%attacker%} to 0
+    set {kills.%attacker%} to {kills.%attacker%} + 1
+		
+command /kills:
+    trigger:
+        send message "&fYou have &6%{kills.%player%}% &ftotal kills" to player
+
+on  join:
+  if {kills.%player%} isn't set:
+    set {kills.%player%} to 0

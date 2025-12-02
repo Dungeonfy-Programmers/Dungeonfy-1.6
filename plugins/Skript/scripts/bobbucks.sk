@@ -1,0 +1,23 @@
+on rightclick:
+    name of player's held item contains "&6Restoration Potion":
+        play sound "entity.generic.drink" with volume 1 and pitch 1 at player
+        add 200 to player's health
+        remove event-item from player
+		
+on rightclick:
+    name of player's held item contains "&8Cola-Coca™️":
+        play sound "entity.generic.drink" with volume 1 and pitch 1 at player
+        apply strength 5 to player for 20 seconds
+        remove event-item from player
+		
+on rightclick:
+    name of player's held item contains "&9Glass of Oil and Water":
+        play sound "entity.generic.drink" with volume 1 and pitch 1 at player
+        apply poison 10 to player for 20 seconds
+        remove event-item from player
+		
+on rightclick:
+    name of player's held item contains "&4Beer Keg":
+        play sound "entity.generic.drink" with volume 1 and pitch 1 at player
+        apply strength 5 to player for 20 seconds
+        remove event-item from player

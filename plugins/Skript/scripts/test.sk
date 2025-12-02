@@ -1,0 +1,74 @@
+on fuel burn:
+    cancel event
+on walk on black concrete:
+    kill player
+command /discordpromo:
+    permission: op
+    trigger:
+        broadcast "&fYou can check out our discord:&b https://discord.gg/yhw4ajkCu8"
+        broadcast "&fWe'll be hosting &6giveaways &rand announcing new &dudpates &rthere :)"
+
+command /rules:
+    trigger:
+        send message "&l&4Rules:" to player
+        send message "&f- please don’t bully or harass anyone (toxicity)" to player
+        send message "&f- no hacking, duping, backdoors, lag machines, or any malicious and dangerous hacks/tricks" to player
+        send message "&f- no macroing" to player
+        send message "&f- don’t abuse admin items if you find any them, or you will be wiped" to player
+
+command /discord:
+    trigger:
+        send message "&fYou can check out our discord:&b https://discord.gg/yhw4ajkCu8" to player
+        send message "&fWe'll be hosting &6giveaways &rand announcing new &dudpates &rthere :)" to player
+
+command /story:
+    permission: op
+    trigger:
+        make player execute command "/execute at @p run tp @p -225 31 69 90 ~"
+		
+on first login:
+    send message "&fWelcome &6%player%&f! Kill pigs for money. Dont forget to join the discord for giveaways and updates: https://discord.gg/yhw4ajkCu8" to player
+    give stone sword named "&fStarter Blade" to player
+    give 16 baked potato to player
+    send message "&fHere's an early game guide: &6https://youtu.be/Pm4Ug8M-YnA?t=15"
+
+
+on chat:
+    name of player is "SevenBicycle718":
+        cancel event
+        broadcast "&c[&fYOUTUBE&c] %player%: &f%Message%"
+
+
+on death:
+    victim is enderman
+    attacker is player
+    chance of 50%:
+        drop end crystal at event-location
+        send title "&dEnd Crystal" with subtitle "&7Rare Drop!" to attacker
+
+#afk kicker
+every 120 seconds:
+    loop all players:
+        if {loopplayerloc.%loop-player%} isn't set:
+            set {loopplayerloc.%loop-player%} to loop-player's location
+        set {oldloopplayerloc.%loop-player%} to {loopplayerloc.%loop-player%}
+        wait 5 seconds
+        set {loopplayerloc.%loop-player%} to loop-player's location
+        if {loopplayerloc.%loop-player%} = {oldloopplayerloc.%loop-player%}:
+            if loop-player is a op:
+                #hi
+            else:
+                execute console command "/kick %loop-player% afk"
+				
+#diceroll system
+command /roll:
+    trigger:
+        set {random} to a random integer between 1 and 20
+        if {random} = 1 or 2 or 3 or 4 or 5 or 6 or 7 or 8 or 9 or 10:
+            send title "&4Ω" with subtitle "&4%{random}%"
+            wait 6 ticks
+            make player execute command "/roll"
+        else:
+            send title "&6Ω" with subtitle "&6%{random}%"
+            wait 6 ticks
+            make player execute command "/roll"
